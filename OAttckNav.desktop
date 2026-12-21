@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OAttckNav
+Comment=MITRE ATT&CK navigator — techniques, groups, Navigator layers, coverage gaps
+Exec=OAttckNav
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OCore;
+Keywords=OAttckNav;owlsec;security;mitre;attack;ttp;navigator;threat;coverage;apt;
+StartupNotify=true

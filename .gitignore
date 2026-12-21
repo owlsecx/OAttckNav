@@ -1,0 +1,8 @@
+# compiled binary
+/OAttckNav
+
+# build output
+dist/
+build/
+*.test
+*.out
