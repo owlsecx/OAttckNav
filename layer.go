@@ -2,6 +2,7 @@ package main
 
 import (
 	"encoding/json"
+	"errors"
 	"fmt"
 	"os"
 	"sort"
@@ -126,6 +127,13 @@ func loadLayer(path string) (*navLayer, error) {
 	var l navLayer
 	if err := json.Unmarshal(data, &l); err != nil {
 		return nil, fmt.Errorf("not a valid Navigator layer JSON: %v", err)
+	}
+	// any JSON object can be read as an empty layer; a layer has a list of techniques
+	var has struct {
+		Techniques *json.RawMessage `json:"techniques"`
+	}
+	if json.Unmarshal(data, &has) != nil || has.Techniques == nil {
+		return nil, errors.New("not a Navigator layer: there is no list of techniques in it")
 	}
 	return &l, nil
 }

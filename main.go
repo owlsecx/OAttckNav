@@ -6,7 +6,7 @@
 //
 //	Author  : khaled.s.haddad
 //	Website : owlsec.org
-//	Version : 1.0  — Professional Edition
+//	Version : 2.0.0  — Professional Edition
 //	License : GPL-3.0
 //	Go      : 1.21+  (standard library only)
 //	Data    : ATT&CK Enterprise — 706 techniques, 174 groups
@@ -39,7 +39,7 @@ import (
 
 const (
 	appName    = "OAttckNav"
-	appVersion = "1.0"
+	appVersion = "2.0.0"
 	appAuthor  = "khaled.s.haddad"
 	appWebsite = "owlsec.org"
 	appTagline = "MITRE ATT&CK Navigator & Coverage"

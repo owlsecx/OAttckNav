@@ -32,7 +32,7 @@ func cliUsage() {
 	u.F("--platform NAME", "Platform filter for --layer")
 	u.H("Output")
 	u.F("--json", "Print the report as JSON")
-	u.F("--save FILE", "Save as .txt .json .md .csv .sarif")
+	u.F("--save FILE", "Save as .txt .json .md .csv .sarif .html")
 	u.F("--no-color", "Disable ANSI colours")
 	u.F("--version", "Show version")
 }
